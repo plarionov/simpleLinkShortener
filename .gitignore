@@ -1,0 +1,25 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.db
+*.db-shm
+*.db-wal
+
+*.test
+
+*.out
+
+bin/
+.idea/
+.vscode/
+
+.editorconfig
+
+# env file
+.env
+
+# mac specific
+.DS_Store
+cmd/.DS_Store
